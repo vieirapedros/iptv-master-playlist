@@ -53,7 +53,9 @@
 📥 Baixando: https://www.apsattv.com/frlg.m3u
 📥 Baixando: https://www.apsattv.com/jplg.m3u
 📥 Baixando: https://github.com/iprtl/m3u/raw/live/Pluto.m3u
+⚠️  Falha ao baixar (ignorado): https://github.com/iprtl/m3u/raw/live/Pluto.m3u
 📥 Baixando: https://github.com/iprtl/m3u/raw/live/Freetv.m3u
+⚠️  Falha ao baixar (ignorado): https://github.com/iprtl/m3u/raw/live/Freetv.m3u
 📥 Baixando: https://raw.githubusercontent.com/abusaeeidx/IPTV-Scraper-Zilla/main/combined-playlist.m3u
 📥 Baixando: https://raw.githubusercontent.com/appcml/iptv-live-validator/refs/heads/main/output/lista_tv.m3u
 📥 Baixando: https://raw.githubusercontent.com/BuddyChewChew/buddylive-combined/refs/heads/main/combined_playlist.m3u
@@ -79,275 +81,135 @@
 📥 Baixando: https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8
 📥 Baixando (iptv-org): https://iptv-org.github.io/iptv/index.m3u
 📂 Fonte local (iptv-org): playlist_iptv-org.m3u
-📊 Brutos: 39225
-Midia: 25/5853 concluidos
-Midia: 50/5853 concluidos
-Midia: 75/5853 concluidos
-Midia: 100/5853 concluidos
-Midia: 125/5853 concluidos
-Midia: 150/5853 concluidos
-Midia: 175/5853 concluidos
-Midia: 200/5853 concluidos
-Midia: 225/5853 concluidos
-Midia: 250/5853 concluidos
-Midia: 275/5853 concluidos
-Midia: 300/5853 concluidos
-Midia: 325/5853 concluidos
-Midia: 350/5853 concluidos
-Midia: 375/5853 concluidos
-Midia: 400/5853 concluidos
-Midia: 425/5853 concluidos
-Midia: 450/5853 concluidos
-Midia: 475/5853 concluidos
-Midia: 500/5853 concluidos
-Midia: 525/5853 concluidos
-Midia: 550/5853 concluidos
-Midia: 575/5853 concluidos
-Midia: 600/5853 concluidos
-Midia: 625/5853 concluidos
-Midia: 650/5853 concluidos
-Midia: 675/5853 concluidos
-Midia: 700/5853 concluidos
-Midia: 725/5853 concluidos
-Midia: 750/5853 concluidos
-Midia: 775/5853 concluidos
-Midia: 800/5853 concluidos
-Midia: 825/5853 concluidos
-Midia: 850/5853 concluidos
-Midia: 875/5853 concluidos
-Midia: 900/5853 concluidos
-Midia: 925/5853 concluidos
-Midia: 950/5853 concluidos
-Midia: 975/5853 concluidos
-Midia: 1000/5853 concluidos
-Midia: 1025/5853 concluidos
-Midia: 1050/5853 concluidos
-Midia: 1075/5853 concluidos
-Midia: 1100/5853 concluidos
-Midia: 1125/5853 concluidos
-Midia: 1150/5853 concluidos
-Midia: 1175/5853 concluidos
-Midia: 1200/5853 concluidos
-Midia: 1225/5853 concluidos
-Midia: 1250/5853 concluidos
-Midia: 1275/5853 concluidos
-Midia: 1300/5853 concluidos
-Midia: 1325/5853 concluidos
-Midia: 1350/5853 concluidos
-Midia: 1375/5853 concluidos
-Midia: 1400/5853 concluidos
-Midia: 1425/5853 concluidos
-Midia: 1450/5853 concluidos
-Midia: 1475/5853 concluidos
-Midia: 1500/5853 concluidos
-Midia: 1525/5853 concluidos
-Midia: 1550/5853 concluidos
-Midia: 1575/5853 concluidos
-Midia: 1600/5853 concluidos
-Midia: 1625/5853 concluidos
-Midia: 1650/5853 concluidos
-Midia: 1675/5853 concluidos
-Midia: 1700/5853 concluidos
-Midia: 1725/5853 concluidos
-Midia: 1750/5853 concluidos
-Midia: 1775/5853 concluidos
-Midia: 1800/5853 concluidos
-Midia: 1825/5853 concluidos
-Midia: 1850/5853 concluidos
-Midia: 1875/5853 concluidos
-Midia: 1900/5853 concluidos
-Midia: 1925/5853 concluidos
-Midia: 1950/5853 concluidos
-Midia: 1975/5853 concluidos
-Midia: 2000/5853 concluidos
-Midia: 2025/5853 concluidos
-Midia: 2050/5853 concluidos
-Midia: 2075/5853 concluidos
-Midia: 2100/5853 concluidos
-Midia: 2125/5853 concluidos
-Midia: 2150/5853 concluidos
-Midia: 2175/5853 concluidos
-Midia: 2200/5853 concluidos
-Midia: 2225/5853 concluidos
-Midia: 2250/5853 concluidos
-Midia: 2275/5853 concluidos
-Midia: 2300/5853 concluidos
-Midia: 2325/5853 concluidos
-Midia: 2350/5853 concluidos
-Midia: 2375/5853 concluidos
-Midia: 2400/5853 concluidos
-Midia: 2425/5853 concluidos
-Midia: 2450/5853 concluidos
-Midia: 2475/5853 concluidos
-Midia: 2500/5853 concluidos
-Midia: 2525/5853 concluidos
-Midia: 2550/5853 concluidos
-Midia: 2575/5853 concluidos
-Midia: 2600/5853 concluidos
-Midia: 2625/5853 concluidos
-Midia: 2650/5853 concluidos
-Midia: 2675/5853 concluidos
-Midia: 2700/5853 concluidos
-Midia: 2725/5853 concluidos
-Midia: 2750/5853 concluidos
-Midia: 2775/5853 concluidos
-Midia: 2800/5853 concluidos
-Midia: 2825/5853 concluidos
-Midia: 2850/5853 concluidos
-Midia: 2875/5853 concluidos
-Midia: 2900/5853 concluidos
-Midia: 2925/5853 concluidos
-Midia: 2950/5853 concluidos
-Midia: 2975/5853 concluidos
-Midia: 3000/5853 concluidos
-Midia: 3025/5853 concluidos
-Midia: 3050/5853 concluidos
-Midia: 3075/5853 concluidos
-Midia: 3100/5853 concluidos
-Midia: 3125/5853 concluidos
-Midia: 3150/5853 concluidos
-Midia: 3175/5853 concluidos
-Midia: 3200/5853 concluidos
-Midia: 3225/5853 concluidos
-Midia: 3250/5853 concluidos
-Midia: 3275/5853 concluidos
-Midia: 3300/5853 concluidos
-Midia: 3325/5853 concluidos
-Midia: 3350/5853 concluidos
-Midia: 3375/5853 concluidos
-Midia: 3400/5853 concluidos
-Midia: 3425/5853 concluidos
-Midia: 3450/5853 concluidos
-Midia: 3475/5853 concluidos
-Midia: 3500/5853 concluidos
-Midia: 3525/5853 concluidos
-Midia: 3550/5853 concluidos
-Midia: 3575/5853 concluidos
-Midia: 3600/5853 concluidos
-Midia: 3625/5853 concluidos
-Midia: 3650/5853 concluidos
-Midia: 3675/5853 concluidos
-Midia: 3700/5853 concluidos
-Midia: 3725/5853 concluidos
-Midia: 3750/5853 concluidos
-Midia: 3775/5853 concluidos
-Midia: 3800/5853 concluidos
-Midia: 3825/5853 concluidos
-Midia: 3850/5853 concluidos
-Midia: 3875/5853 concluidos
-Midia: 3900/5853 concluidos
-Midia: 3925/5853 concluidos
-Midia: 3950/5853 concluidos
-Midia: 3975/5853 concluidos
-Midia: 4000/5853 concluidos
-Midia: 4025/5853 concluidos
-Midia: 4050/5853 concluidos
-Midia: 4075/5853 concluidos
-Midia: 4100/5853 concluidos
-Midia: 4125/5853 concluidos
-Midia: 4150/5853 concluidos
-Midia: 4175/5853 concluidos
-Midia: 4200/5853 concluidos
-Midia: 4225/5853 concluidos
-Midia: 4250/5853 concluidos
-Midia: 4275/5853 concluidos
-Midia: 4300/5853 concluidos
-Midia: 4325/5853 concluidos
-Midia: 4350/5853 concluidos
-Midia: 4375/5853 concluidos
-Midia: 4400/5853 concluidos
-Midia: 4425/5853 concluidos
-Midia: 4450/5853 concluidos
-Midia: 4475/5853 concluidos
-Midia: 4500/5853 concluidos
-Midia: 4525/5853 concluidos
-Midia: 4550/5853 concluidos
-Midia: 4575/5853 concluidos
-Midia: 4600/5853 concluidos
-Midia: 4625/5853 concluidos
-Midia: 4650/5853 concluidos
-Midia: 4675/5853 concluidos
-Midia: 4700/5853 concluidos
-Midia: 4725/5853 concluidos
-Midia: 4750/5853 concluidos
-Midia: 4775/5853 concluidos
-Midia: 4800/5853 concluidos
-Midia: 4825/5853 concluidos
-Midia: 4850/5853 concluidos
-Midia: 4875/5853 concluidos
-Midia: 4900/5853 concluidos
-Midia: 4925/5853 concluidos
-Midia: 4950/5853 concluidos
-Midia: 4975/5853 concluidos
-Midia: 5000/5853 concluidos
-Midia: 5025/5853 concluidos
-Midia: 5050/5853 concluidos
-Midia: 5075/5853 concluidos
-Midia: 5100/5853 concluidos
-Midia: 5125/5853 concluidos
-Midia: 5150/5853 concluidos
-Midia: 5175/5853 concluidos
-Midia: 5200/5853 concluidos
-Midia: 5225/5853 concluidos
-Midia: 5250/5853 concluidos
-Midia: 5275/5853 concluidos
-Midia: 5300/5853 concluidos
-Midia: 5325/5853 concluidos
-Midia: 5350/5853 concluidos
-Midia: 5375/5853 concluidos
-Midia: 5400/5853 concluidos
-Midia: 5425/5853 concluidos
-Midia: 5450/5853 concluidos
-Midia: 5475/5853 concluidos
-Midia: 5500/5853 concluidos
-Midia: 5525/5853 concluidos
-Midia: 5550/5853 concluidos
-Midia: 5575/5853 concluidos
-Midia: 5600/5853 concluidos
-Midia: 5625/5853 concluidos
-Midia: 5650/5853 concluidos
-Midia: 5675/5853 concluidos
-Midia: 5700/5853 concluidos
-Midia: 5725/5853 concluidos
-Midia: 5750/5853 concluidos
-Midia: 5775/5853 concluidos
-Midia: 5800/5853 concluidos
-Midia: 5825/5853 concluidos
-Midia: 5850/5853 concluidos
-{"tested": 5853, "approved": 689, "failed_now": 5164, "quarantine": 8181, "discarded": 0}
-📊 Parseados (únicos por URL): 41291
+📊 Brutos: 39402
+Midia: 25/2364 concluidos
+Midia: 50/2364 concluidos
+Midia: 75/2364 concluidos
+Midia: 100/2364 concluidos
+Midia: 125/2364 concluidos
+Midia: 150/2364 concluidos
+Midia: 175/2364 concluidos
+Midia: 200/2364 concluidos
+Midia: 225/2364 concluidos
+Midia: 250/2364 concluidos
+Midia: 275/2364 concluidos
+Midia: 300/2364 concluidos
+Midia: 325/2364 concluidos
+Midia: 350/2364 concluidos
+Midia: 375/2364 concluidos
+Midia: 400/2364 concluidos
+Midia: 425/2364 concluidos
+Midia: 450/2364 concluidos
+Midia: 475/2364 concluidos
+Midia: 500/2364 concluidos
+Midia: 525/2364 concluidos
+Midia: 550/2364 concluidos
+Midia: 575/2364 concluidos
+Midia: 600/2364 concluidos
+Midia: 625/2364 concluidos
+Midia: 650/2364 concluidos
+Midia: 675/2364 concluidos
+Midia: 700/2364 concluidos
+Midia: 725/2364 concluidos
+Midia: 750/2364 concluidos
+Midia: 775/2364 concluidos
+Midia: 800/2364 concluidos
+Midia: 825/2364 concluidos
+Midia: 850/2364 concluidos
+Midia: 875/2364 concluidos
+Midia: 900/2364 concluidos
+Midia: 925/2364 concluidos
+Midia: 950/2364 concluidos
+Midia: 975/2364 concluidos
+Midia: 1000/2364 concluidos
+Midia: 1025/2364 concluidos
+Midia: 1050/2364 concluidos
+Midia: 1075/2364 concluidos
+Midia: 1100/2364 concluidos
+Midia: 1125/2364 concluidos
+Midia: 1150/2364 concluidos
+Midia: 1175/2364 concluidos
+Midia: 1200/2364 concluidos
+Midia: 1225/2364 concluidos
+Midia: 1250/2364 concluidos
+Midia: 1275/2364 concluidos
+Midia: 1300/2364 concluidos
+Midia: 1325/2364 concluidos
+Midia: 1350/2364 concluidos
+Midia: 1375/2364 concluidos
+Midia: 1400/2364 concluidos
+Midia: 1425/2364 concluidos
+Midia: 1450/2364 concluidos
+Midia: 1475/2364 concluidos
+Midia: 1500/2364 concluidos
+Midia: 1525/2364 concluidos
+Midia: 1550/2364 concluidos
+Midia: 1575/2364 concluidos
+Midia: 1600/2364 concluidos
+Midia: 1625/2364 concluidos
+Midia: 1650/2364 concluidos
+Midia: 1675/2364 concluidos
+Midia: 1700/2364 concluidos
+Midia: 1725/2364 concluidos
+Midia: 1750/2364 concluidos
+Midia: 1775/2364 concluidos
+Midia: 1800/2364 concluidos
+Midia: 1825/2364 concluidos
+Midia: 1850/2364 concluidos
+Midia: 1875/2364 concluidos
+Midia: 1900/2364 concluidos
+Midia: 1925/2364 concluidos
+Midia: 1950/2364 concluidos
+Midia: 1975/2364 concluidos
+Midia: 2000/2364 concluidos
+Midia: 2025/2364 concluidos
+Midia: 2050/2364 concluidos
+Midia: 2075/2364 concluidos
+Midia: 2100/2364 concluidos
+Midia: 2125/2364 concluidos
+Midia: 2150/2364 concluidos
+Midia: 2175/2364 concluidos
+Midia: 2200/2364 concluidos
+Midia: 2225/2364 concluidos
+Midia: 2250/2364 concluidos
+Midia: 2275/2364 concluidos
+Midia: 2300/2364 concluidos
+Midia: 2325/2364 concluidos
+Midia: 2350/2364 concluidos
+{"tested": 2364, "approved": 520, "failed_now": 1844, "quarantine": 10025, "discarded": 0}
+📊 Parseados (únicos por URL): 41552
 ⚡ Cache atual (sem validação): 0
-⚡ Domínio confiável:           80
-⏭️  Pulados (blacklist ativa):  7900
-🧹 Blacklist expirada podada:   14888
-🧹 Cache expirado podado:       17831
-🔎 Para validar agora: 33311
-🔎 Validando 33311 URLs com 64 jobs paralelos...
-✅ URLs válidas após validação: 17725
-🚫 Blacklist final: 27720 entradas
-📌 (Brasil)        50 canais
-📌 (Portugal)      37 canais
-📌 (Argentina)     7 canais
-📌 (México)        51 canais
+⚡ Domínio confiável:           77
+⏭️  Pulados (blacklist ativa):  21052
+🧹 Blacklist expirada podada:   2482
+🧹 Cache expirado podado:       17725
+🔎 Para validar agora: 20423
+🔎 Validando 20423 URLs com 64 jobs paralelos...
+✅ URLs válidas após validação: 17305
+🚫 Blacklist final: 28433 entradas
+📌 (Brasil)        48 canais
+📌 (Portugal)      16 canais
+📌 (Argentina)     8 canais
+📌 (México)        33 canais
 📌 (Peru)          5 canais
-📌 (España)        54 canais
-📌 (Estados Unidos) 102 canais
-📌 (Reino Unido)   74 canais
+📌 (España)        35 canais
+📌 (Estados Unidos) 44 canais
+📌 (Reino Unido)   39 canais
 📌 (Itália)        248 canais
-📌 (França)        55 canais
-📌 (Japão)         3 canais
+📌 (França)        36 canais
+📌 (Japão)         5 canais
 📌 (Colômbia)      1 canais
+📌 (Venezuela)     1 canais
 📌 (Alemanha)      1 canais
-📌 (Dinamarca)     1 canais
-📌 (WORLD - Outros) 10352 canais
-📌 (IPTV-ORG (Global)) 7373 canais
+📌 (WORLD - Outros) 9934 canais
+📌 (IPTV-ORG (Global)) 7371 canais
 ==================================
 ✅ FINALIZADO
-📊 Brutos:      39225
-📊 Parseados:   41291
-📊 Anterior:    18524
-📊 Funcionais:  18414
-📊 Taxa:        44%
+📊 Brutos:      39402
+📊 Parseados:   41552
+📊 Anterior:    18414
+📊 Funcionais:  17825
+📊 Taxa:        42%
 📄 Output:      master.m3u
 📄 Blacklist:   blacklist.txt
 📄 Cache:       cache_ok.txt
