@@ -3,12 +3,12 @@
 <!-- PLAYLIST-STATS:START -->
 ## Última atualização
 
-- Atualizada em: 18/12/2026 às 19:31 (Brasília)
-- Entradas totais: 17464
-- Aprovadas em teste de mídia (23 países): 573
-- Publicadas com filtro HTTP, sem teste de mídia (WORLD e IPTV-ORG): 16891
-- URLs em quarentena: 14267
-- URLs descartadas: 2159
+- Atualizada em: 22/12/2026 às 00:27 (Brasília)
+- Entradas totais: 18036
+- Aprovadas em teste de mídia (23 países): 798
+- Publicadas com filtro HTTP, sem teste de mídia (WORLD e IPTV-ORG): 17238
+- URLs em quarentena: 14133
+- URLs descartadas: 3785
 
 Contagens de URLs, não emissoras. Mídia: amostra de 20 segundos; HTTP mantém cache e exceções do script. Política em VALIDATION.md.
 <!-- PLAYLIST-STATS:END -->
