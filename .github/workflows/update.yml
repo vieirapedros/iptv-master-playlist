@@ -40,7 +40,7 @@ jobs:
       - name: Validate syntax and lifecycle
         run: |
           bash -n update_playlist.sh
-          python3 -m py_compile media_gate.py run_validated_update.py
+          python3 -m py_compile media_gate.py run_validated_update.py build_epg.py
           python3 test_media_gate.py
           test -f validation_state/media.json
       - name: Run selective validation
@@ -72,6 +72,9 @@ jobs:
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               f.write(block)
           PY
+      - name: Build EPG for GitHub Pages
+        continue-on-error: true
+        run: python3 build_epg.py
       - name: Commit playlist and persistent media state
         run: |
           git config user.name 'github-actions[bot]'
@@ -82,6 +85,19 @@ jobs:
             git commit -m 'Update playlist and media validation state'
             git push origin HEAD:${{ github.ref_name }}
           fi
+      - name: Publish EPG to GitHub Pages branch
+        run: |
+          if [ ! -s site/epg.xml ]; then
+            echo 'Sem EPG novo; publicação ignorada.'
+            exit 0
+          fi
+          cd site
+          git init -q -b gh-pages
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m 'Update EPG'
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
       - name: Save HTTP state
         if: success()
         uses: actions/cache/save@v4
