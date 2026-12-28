@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera um guia XMLTV filtrado pelos canais publicados no master.m3u."""
-import gzip, io, json, os, re, sys, time, urllib.request
+import gzip, io, json, os, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -21,6 +21,13 @@ DEFAULT_SOURCES = [
     ["Roku (i.mjh.nz)", MJH + "/Roku/all.xml.gz"],
     ["Tubi (BuddyChewChew)", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml"],
 ]
+EPGSHARE = "https://epgshare01.online/epgshare01/epg_ripper_{}.xml.gz"
+EPGSHARE_CODES = [
+    "BR1", "AR1", "MX1", "PE1", "CL1", "CO1", "UY1", "EC1", "VE1",
+    "PT1", "ES1", "UK1", "IT1", "FR1", "DE1", "DK1", "NO1", "SE1", "NL1",
+    "US2", "JP1", "PLEX1",
+]
+DEFAULT_SOURCES += [[f"epgshare01 {c}", EPGSHARE.format(c)] for c in EPGSHARE_CODES]
 SOURCES = json.loads(os.environ["EPG_SOURCES"]) if os.environ.get("EPG_SOURCES") else DEFAULT_SOURCES
 ID_RE = re.compile(r'tvg-id="([^"]+)"')
 TIME_RE = re.compile(r"^(\d{14})(?:\s*([+-])(\d{2})(\d{2}))?")
@@ -53,6 +60,11 @@ def fetch(url):
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=120) as r:
                 return r.read()
+        except urllib.error.HTTPError as exc:
+            last = exc
+            if exc.code in (404, 410):
+                break
+            time.sleep(3 * (attempt + 1))
         except Exception as exc:
             last = exc
             time.sleep(3 * (attempt + 1))
