@@ -118,6 +118,9 @@ URLS=(
   "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u"
   "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/main/OpenIPTVItaly.m3u"
   "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8"
+
+  # Nexonic — canais oficiais gratuitos, verificados 3x ao dia
+  "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u"
 )
 
 # ─── Fontes iptv-org (categoria própria; snapshot local como fallback) ────────
