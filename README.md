@@ -3,15 +3,27 @@
 <!-- PLAYLIST-STATS:START -->
 ## Última atualização
 
-- Atualizada em: 25/12/2026 às 22:39 (Brasília)
-- Entradas totais: 18010
-- Aprovadas em teste de mídia (23 países): 813
-- Publicadas com filtro HTTP, sem teste de mídia (WORLD e IPTV-ORG): 17197
-- URLs em quarentena: 14113
-- URLs descartadas: 5256
+- Atualizada em: 29/12/2026 às 16:40 (Brasília)
+- Entradas totais: 13715
+- Aprovadas em teste de mídia (23 países): 2752
+- Publicadas com filtro HTTP, sem teste de mídia (WORLD e IPTV-ORG): 10963
+- URLs em quarentena: 15428
+- URLs descartadas: 6224
 
 Contagens de URLs, não emissoras. Mídia: amostra de 20 segundos; HTTP mantém cache e exceções do script. Política em VALIDATION.md.
 <!-- PLAYLIST-STATS:END -->
+
+<!-- EPG-STATS:START -->
+## Guia de programação (EPG)
+
+- Endereço: https://vieirapedros.github.io/iptv-master-playlist/epg.xml
+- Entradas da playlist com guia: 555 de 13715 (4.0%)
+- Entradas sem tvg-id: 3049
+- Canais no guia: 540 | Programas: 28900
+- Fontes lidas: 26 de 27
+
+Cobertura medida por tvg-id; canais sem identificador correspondente ficam sem programação.
+<!-- EPG-STATS:END -->
 
 
 Pipeline que consolida dezenas de fontes públicas de listas IPTV (`.m3u`) em uma única
