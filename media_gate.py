@@ -136,12 +136,24 @@ def gate(blocks,http,media,valid,pending):
             candidates.setdefault(k,item['row'])
     now=int(time.time())
     tasks=[(k,row) for k,row in candidates.items() if k not in items or due(items[k],now)]
+    tasks.sort(key=lambda t:items[t[0]].get('last_test',0) if t[0] in items else 0)
+    budget=int(os.getenv('MEDIA_BUDGET_SECONDS','0'))
+    deadline=time.time()+budget if budget>0 else None
+    def run(pair):
+        if deadline is not None and time.time()>=deadline:
+            return None
+        return test(pair[1])
     results={}
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for (k,row),result in zip(tasks,pool.map(lambda pair:test(pair[1]),tasks)):
+        for (k,row),result in zip(tasks,pool.map(run,tasks)):
+            if result is None:
+                continue
             results[k]=result
             if len(results)%25==0:
                 print(f'Midia: {len(results)}/{len(tasks)} concluidos',flush=True)
+    deferred=len(tasks)-len(results)
+    if deferred:
+        print(f'Midia: {deferred} URLs adiadas para a proxima execucao (orcamento de tempo)',flush=True)
     reports=Path('reports'); reports.mkdir(exist_ok=True)
     (reports/'media_attempts.json').write_text(json.dumps(results,indent=2))
     failures=sum(not r['ok'] for r in results.values())
@@ -151,8 +163,10 @@ def gate(blocks,http,media,valid,pending):
     for k,row in candidates.items():
         if k in results:
             items[k]=transition(items.get(k),row,results[k],now)
-        item=items[k]
-        if k in results and results[k]['ok']:
+        item=items.get(k)
+        if item is None:
+            continue
+        if (results[k]['ok'] if k in results else item['status']=='approved'):
             approved.append(row)
         rows.append([k,row[1],row[3],item['status'],item['reason'],k in results,item.get('first_failure'),item.get('next_test')])
     others=[r for r in others if digest(r[2]) not in items]
@@ -162,7 +176,7 @@ def gate(blocks,http,media,valid,pending):
         writer=csv.writer(f)
         writer.writerow(['url_sha256','canal','pais','estado','motivo','testado_agora','primeira_falha_unix','proximo_teste_unix'])
         writer.writerows(rows)
-    summary={'tested':len(results),'approved':len(approved),'failed_now':failures,'quarantine':sum(i['status']=='quarantine' for i in items.values()),'discarded':sum(i['status']=='discarded' for i in items.values())}
+    summary={'tested':len(results),'approved':len(approved),'failed_now':failures,'quarantine':sum(i['status']=='quarantine' for i in items.values()),'discarded':sum(i['status']=='discarded' for i in items.values()),'deferred':deferred}
     (reports/'media_summary.json').write_text(json.dumps(summary,indent=2))
     print(json.dumps(summary),flush=True)
 

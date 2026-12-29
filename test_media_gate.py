@@ -65,4 +65,31 @@ class Tests(unittest.TestCase):
                 self.assertEqual(Path('valid').read_text().strip(),ROW[2])
                 self.assertEqual(json.loads(Path('pending').read_text())['items'][m.digest(ROW[2])]['status'],'approved')
             finally:os.chdir(cwd)
+    def test_budget_defers_and_keeps_approved(self):
+        import time as _t
+        cwd=os.getcwd()
+        new=ROW.copy();new[2]='https://example.invalid/new';new[1]='New'
+        third=ROW.copy();third[2]='https://example.invalid/third';third[1]='Third'
+        with tempfile.TemporaryDirectory() as temp:
+            os.chdir(temp)
+            try:
+                Path('validation_state').mkdir()
+                state={'schema':1,'items':{m.digest(ROW[2]):m.transition(None,ROW,OK,100)}}
+                Path('validation_state/media.json').write_text(json.dumps(state))
+                Path('blocks').write_text(''.join(m.US.join(r)+'\n' for r in (ROW,new,third)))
+                def slow(row):
+                    _t.sleep(1.3)
+                    return OK
+                env={'MEDIA_JOBS':'1','MEDIA_BUDGET_SECONDS':'1'}
+                with patch.dict(os.environ,env),patch.object(m,'preflight'),patch.object(m,'test',side_effect=slow):
+                    m.gate('blocks','http','media','valid','pending')
+                valid=Path('valid').read_text().split()
+                self.assertIn(ROW[2],valid)
+                self.assertIn(new[2],valid)
+                self.assertNotIn(third[2],valid)
+                summary=json.loads(Path('reports/media_summary.json').read_text())
+                self.assertEqual(summary['tested'],1)
+                self.assertEqual(summary['deferred'],2)
+                self.assertNotIn(m.digest(third[2]),json.loads(Path('pending').read_text())['items'])
+            finally:os.chdir(cwd)
 if __name__=='__main__':unittest.main()

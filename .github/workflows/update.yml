@@ -21,9 +21,10 @@ jobs:
       CACHE_MAX_AGE_DAYS: 2
       BLACKLIST_TTL_DAYS: 7
       MIN_DIFF_PCT: 50
-      MEDIA_JOBS: 4
+      MEDIA_JOBS: 8
       MEDIA_SECONDS: 20
       MEDIA_TIMEOUT_SECONDS: 75
+      MEDIA_BUDGET_SECONDS: 14400
     steps:
       - uses: actions/checkout@v4
       - name: Restore HTTP state
@@ -83,7 +84,13 @@ jobs:
           git add -f validation_state/media.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update playlist and media validation state'
-            git push origin HEAD:${{ github.ref_name }}
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}; then
+                exit 0
+              fi
+              sleep 10
+            done
+            exit 1
           fi
       - name: Publish EPG to GitHub Pages branch
         run: |
