@@ -3,11 +3,11 @@
 <!-- PLAYLIST-STATS:START -->
 ## Última atualização
 
-- Atualizada em: 29/12/2026 às 23:02 (Brasília)
-- Entradas totais: 13659
-- Aprovadas em teste de mídia (23 países): 2647
-- Publicadas com filtro HTTP, sem teste de mídia (WORLD e IPTV-ORG): 11012
-- URLs em quarentena: 15513
+- Atualizada em: 30/12/2026 às 10:20 (Brasília)
+- Entradas totais: 13457
+- Aprovadas em teste de mídia (23 países): 2600
+- Publicadas com filtro HTTP, sem teste de mídia (WORLD e IPTV-ORG): 10857
+- URLs em quarentena: 17418
 - URLs descartadas: 6224
 
 Contagens de URLs, não emissoras. Mídia: amostra de 20 segundos; HTTP mantém cache e exceções do script. Política em VALIDATION.md.
@@ -17,10 +17,10 @@ Contagens de URLs, não emissoras. Mídia: amostra de 20 segundos; HTTP mantém 
 ## Guia de programação (EPG)
 
 - Endereço: https://vieirapedros.github.io/iptv-master-playlist/epg.xml
-- Entradas da playlist com guia: 500 de 13659 (3.7%)
-- Entradas sem tvg-id: 3037
-- Canais no guia: 491 | Programas: 29226
-- Fontes lidas: 26 de 27
+- Entradas da playlist com guia: 461 de 13457 (3.4%)
+- Entradas sem tvg-id: 3032
+- Canais no guia: 446 | Programas: 29471
+- Fontes lidas: 49 de 50
 
 Cobertura medida por tvg-id; canais sem identificador correspondente ficam sem programação.
 <!-- EPG-STATS:END -->
