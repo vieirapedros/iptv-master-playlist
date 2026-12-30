@@ -13,7 +13,7 @@ README = Path(os.environ.get("README_FILE", "README.md"))
 UA = "Mozilla/5.0 (compatible; iptv-master-playlist-epg/1.0)"
 PAST_HOURS = 6
 FUTURE_DAYS = 3
-MJH = "https://github.com/matthuisman/i.mjh.nz/raw/master"
+MJH = "https://i.mjh.nz"
 DEFAULT_SOURCES = [
     ["Pluto TV (i.mjh.nz)", MJH + "/PlutoTV/all.xml.gz"],
     ["Samsung TV Plus (i.mjh.nz)", MJH + "/SamsungTVPlus/all.xml.gz"],
@@ -28,6 +28,14 @@ EPGSHARE_CODES = [
     "US2", "JP1", "PLEX1",
 ]
 DEFAULT_SOURCES += [[f"epgshare01 {c}", EPGSHARE.format(c)] for c in EPGSHARE_CODES]
+OPENEPG = "https://www.open-epg.com/files/{}.xml.gz"
+OPENEPG_COUNTRIES = [
+    "brazil", "argentina", "mexico", "peru", "chile", "colombia", "uruguay",
+    "paraguay", "bolivia", "ecuador", "venezuela", "portugal", "spain",
+    "unitedkingdom", "italy", "france", "germany", "denmark", "norway",
+    "sweden", "netherlands", "japan", "unitedstates",
+]
+DEFAULT_SOURCES += [[f"Open-EPG {c}", OPENEPG.format(c)] for c in OPENEPG_COUNTRIES]
 SOURCES = json.loads(os.environ["EPG_SOURCES"]) if os.environ.get("EPG_SOURCES") else DEFAULT_SOURCES
 ID_RE = re.compile(r'tvg-id="([^"]+)"')
 TIME_RE = re.compile(r"^(\d{14})(?:\s*([+-])(\d{2})(\d{2}))?")
